@@ -1,0 +1,17 @@
+# Mihomo Classical Rule-Provider: Lightweight Ad & Tracker Blocklist
+# Raw URL: https://raw.githubusercontent.com/rulekingx/mihomo-ai-rules/main/rules/adblock-lite.yaml
+payload:
+  - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,googlesyndication.com
+  - DOMAIN-SUFFIX,googleadservices.com
+  - DOMAIN-SUFFIX,adservice.google.com
+  - DOMAIN-SUFFIX,pagead2.googlesyndication.com
+  - DOMAIN-SUFFIX,ads.youtube.com
+  - DOMAIN-SUFFIX,adnxs.com
+  - DOMAIN-SUFFIX,adsrvr.org
+  - DOMAIN-SUFFIX,taboola.com
+  - DOMAIN-SUFFIX,outbrain.com
+  - DOMAIN-SUFFIX,criteo.com
+  - DOMAIN-SUFFIX,scorecardresearch.com
+  - DOMAIN-KEYWORD,admarvel
+  - DOMAIN-KEYWORD,admaster
