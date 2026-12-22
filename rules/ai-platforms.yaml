@@ -1,7 +1,8 @@
 # Mihomo Classical Rule-Provider: AI Platforms
+# Last Updated: 2026-12-22
 # Raw URL: https://raw.githubusercontent.com/rulekingx/mihomo-ai-rules/main/rules/ai-platforms.yaml
 payload:
-  # OpenAI / ChatGPT
+  # OpenAI / ChatGPT / Sora
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,oaistatic.com
@@ -9,24 +10,32 @@ payload:
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN,auth0.openai.com
   - DOMAIN,cdn.oaistatic.com
-  # Anthropic / Claude
+  # Anthropic / Claude / Claude Code
   - DOMAIN-SUFFIX,anthropic.com
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,claudeusercontent.com
-  # Google Gemini / AI Studio
+  # Google Gemini / AI Studio / NotebookLM
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,notebooklm.google.com
   - DOMAIN-SUFFIX,makersuite.google.com
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
-  # Perplexity / xAI Grok / Meta AI / Dev AI
+  # Perplexity / xAI Grok / Meta AI / OpenRouter / Poe
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,openrouter.ai
+  - DOMAIN-SUFFIX,poe.com
+  # AI IDE & Coding Assistants
   - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,copilot.github.com
   - DOMAIN-SUFFIX,copilot.microsoft.com
