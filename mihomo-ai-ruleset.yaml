@@ -1,5 +1,6 @@
-# Mihomo (Clash Meta) AI & Media Routing Override
-# Compatible with FlClash, Bettbox, Clash Verge Rev, Clash Party, Clash Mi
+# Mihomo (Clash Meta) AI, Dev & Media Routing Override
+# Updated: 2026-12-22
+# Verified with FlClash v0.9.6, Bettbox v1.20.5, Clash Verge Rev v2.6.0, Clash Party v2.0.6, Clash Mi v1.0.34
 
 proxy-groups:
   - name: Proxy
@@ -9,6 +10,9 @@ proxy-groups:
   - name: AI-Tools
     type: select
     proxies: [US, SG, JP, TW]
+  - name: Dev-Tools
+    type: select
+    proxies: [SG, JP, HK, US, Auto]
   - name: Streaming
     type: select
     proxies: [SG, TW, JP, HK, US]
@@ -52,9 +56,20 @@ rules:
   - DOMAIN-SUFFIX,claude.com,AI-Tools
   - DOMAIN-SUFFIX,anthropic.com,AI-Tools
   - DOMAIN-SUFFIX,gemini.google.com,AI-Tools
+  - DOMAIN-SUFFIX,aistudio.google.com,AI-Tools
+  - DOMAIN-SUFFIX,notebooklm.google.com,AI-Tools
   - DOMAIN-SUFFIX,perplexity.ai,AI-Tools
+  - DOMAIN-SUFFIX,x.ai,AI-Tools
+  - DOMAIN-SUFFIX,grok.com,AI-Tools
+  - DOMAIN-SUFFIX,cursor.com,AI-Tools
+  - DOMAIN-SUFFIX,windsurf.com,AI-Tools
+  - DOMAIN-SUFFIX,githubcopilot.com,AI-Tools
   - DOMAIN-SUFFIX,meta.ai,AI-Tools
   - DOMAIN-SUFFIX,muse.ai,AI-Tools
+  - DOMAIN-SUFFIX,github.com,Dev-Tools
+  - DOMAIN-SUFFIX,githubusercontent.com,Dev-Tools
+  - DOMAIN-SUFFIX,docker.io,Dev-Tools
+  - DOMAIN-SUFFIX,huggingface.co,Dev-Tools
   - GEOSITE,netflix,Streaming
   - GEOSITE,disney,Streaming
   - GEOSITE,youtube,Streaming
