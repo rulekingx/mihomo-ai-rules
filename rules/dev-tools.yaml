@@ -1,0 +1,28 @@
+# Mihomo Classical Rule-Provider: Developer Toolchain (GitHub / Docker / Packages / AI Models)
+# Last Updated: 2026-12-22
+# Raw URL: https://raw.githubusercontent.com/rulekingx/mihomo-ai-rules/main/rules/dev-tools.yaml
+payload:
+  # GitHub & Git LFS / Releases
+  - DOMAIN-SUFFIX,github.com
+  - DOMAIN-SUFFIX,githubusercontent.com
+  - DOMAIN-SUFFIX,githubassets.com
+  - DOMAIN-SUFFIX,github.io
+  - DOMAIN-SUFFIX,ghcr.io
+  # Docker & Container Registries
+  - DOMAIN-SUFFIX,docker.com
+  - DOMAIN-SUFFIX,docker.io
+  - DOMAIN-SUFFIX,gcr.io
+  - DOMAIN-SUFFIX,quay.io
+  # Package Registries & AI Model Hubs
+  - DOMAIN-SUFFIX,npmjs.org
+  - DOMAIN-SUFFIX,registry.npmjs.org
+  - DOMAIN-SUFFIX,pypi.org
+  - DOMAIN-SUFFIX,files.pythonhosted.org
+  - DOMAIN-SUFFIX,crates.io
+  - DOMAIN-SUFFIX,proxy.golang.org
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,hf.co
+  # Cloud & Edge Tooling
+  - DOMAIN-SUFFIX,cloudflare.com
+  - DOMAIN-SUFFIX,vercel.com
+  - DOMAIN-SUFFIX,supabase.com
