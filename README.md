@@ -2,21 +2,24 @@
 
 适用于 **Mihomo (Clash Meta)** 内核客户端的模块化分流规则集、YAML 覆写模板与全局 JS 扩展脚本。已同步验证适配最新正式版：**FlClash v0.9.6**（官方仓库已迁移至 `concord-net/FlClash`）、**Clash Verge Rev v2.6.0**、**Clash Party v2.0.6**、**Bettbox v1.20.5** 与 **Clash Mi v1.0.34**。
 
-> 最近更新：`2026-12-22`
+> 最近更新：`2026-12-23`
 
 ## 目录结构
 
 ```text
 mihomo-ai-rules/
-├── mihomo-ai-ruleset.yaml       # 完整 Mihomo YAML 覆写模板（含 AI / Dev / 流媒体与分地区测速组）
+├── mihomo-ai-ruleset.yaml         # 完整 Mihomo YAML 覆写模板（含 AI / Dev / 流媒体与分地区测速组）
 ├── rules/
-│   ├── ai-platforms.yaml        # AI 平台规则集（ChatGPT / Claude / Gemini / NotebookLM / Grok / Cursor / Windsurf / Copilot）
-│   ├── dev-tools.yaml           # 开发者工具链规则集（GitHub / Docker Hub / GHCR / npm / PyPI / HuggingFace）
-│   ├── streaming-media.yaml     # 国际 4K 流媒体规则集（Netflix / Disney+ / YouTube / TikTok / Spotify）
-│   └── adblock-lite.yaml        # 轻量级无误杀广告与追踪拦截规则集
+│   ├── ai-platforms.yaml          # AI 平台规则集（ChatGPT / Claude / Gemini / NotebookLM / Grok / Cursor / Windsurf / Copilot）
+│   ├── dev-tools.yaml             # 开发者工具链规则集（GitHub / Docker Hub / GHCR / npm / PyPI / HuggingFace）
+│   ├── streaming-media.yaml       # 国际 4K 流媒体规则集（Netflix / Disney+ / YouTube / TikTok / Spotify）
+│   └── adblock-lite.yaml          # 轻量级无误杀广告与追踪拦截规则集
 ├── scripts/
-│   └── clash-verge-override.js  # Clash Verge Rev / Clash Party 全局 JS 扩展脚本（零侵入注入 AI 策略组）
-└── LICENSE                      # MIT License
+│   ├── clash-verge-override.js    # Clash Verge Rev / Clash Party 全局 JS 扩展脚本（零侵入注入 AI 策略组）
+│   └── flclash-override.yaml      # FlClash / Bettbox 防 DNS 污染与 FakeIP 覆写模板（修复全红 Timeout）
+├── docs/
+│   └── flclash-migration-v0.9.6.md # FlClash 迁库 concord-net v0.9.6 选型与常见报错排查笔记
+└── LICENSE                        # MIT License
 ```
 
 ## 方式一：使用远程 `rule-providers` 引用（推荐，自动热更新）
@@ -63,27 +66,24 @@ rules:
   - MATCH,Proxy
 ```
 
-## 方式二：Clash Verge Rev / Clash Party 一键 JS 覆写脚本
+## 方式二：Clash Verge Rev / FlClash 零侵入覆写
 
-如果你不想手动修改原订阅 YAML，直接复制 [`scripts/clash-verge-override.js`](./scripts/clash-verge-override.js) 粘贴到客户端的 **「全局扩展脚本（Global Merge / Script）」** 中启用即可。脚本会自动从现有节点中筛选美 / 新 / 日 / 台节点，生成独立的 `AI-Tools` 与 `AI-Auto` 策略组，解决使用香港节点访问 ChatGPT / Claude 报 `Unsupported Country` 的问题。
+- **Clash Verge Rev / Clash Party**：复制 [`scripts/clash-verge-override.js`](./scripts/clash-verge-override.js) 粘贴到客户端的 **「全局扩展脚本」** 启用即可自动生成 `AI-Tools` 与 `AI-Auto` 策略组。
+- **FlClash v0.9.6 / Bettbox v1.20.5**：导入 [`scripts/flclash-override.yaml`](./scripts/flclash-override.yaml) 启用加密 DoH + FakeIP，解决运营商 DNS 污染引起的测速全红 Timeout。另可查看 [FlClash v0.9.6 迁移与排错笔记](./docs/flclash-migration-v0.9.6.md)。
 
 ## 方式三：可视化在线生成完整配置
 
 如需按个人习惯勾选分流开关并导出完整 YAML（纯浏览器本地运行，无需上传订阅），可使用在线工具：
 - [Mihomo Config Studio（在线 YAML 生成器）](https://mihomo-config-studio.pages.dev/)
 
-## 常见问题
+## 配套开源规则仓库
 
-1. **导入后仍然提示 ChatGPT / Claude 地区不支持？**
-   - 检查 `AI-Tools` 策略组当前是否选在了香港节点，手动切到美国 / 新加坡 / 日本 / 台湾节点后，清理浏览器 Cookie 重试。
-2. **终端里的 `git clone`、`npm`、`pip` 或 `docker pull` 不走规则？**
-   - 系统代理只接管浏览器 HTTP 流量，请在客户端中开启 **TUN 虚拟网卡模式**（Windows 需开启服务模式或管理员权限）。
-3. **如果你使用的是 sing-box 1.14+ 或 v2rayN 7.x？**
-   - 请查看配套仓库：[rulekingx/singbox-ruleset-templates](https://github.com/rulekingx/singbox-ruleset-templates)
+- **sing-box 1.14+ / v2rayN 7.x**：[rulekingx/singbox-ruleset-templates](https://github.com/rulekingx/singbox-ruleset-templates)
+- **iOS Shadowrocket / Loon / Clash iOS / Apple TV**：[rulekingx/ios-proxy-rules](https://github.com/rulekingx/ios-proxy-rules)
 
 ## 相关 Mihomo 客户端中文文档
 
-- **FlClash v0.9.6** 安装与排错文档：[flclash.space](https://flclash.space/)
+- **FlClash v0.9.6** 安装与排错文档：[flclash.space](https://flclash.space/) · [国内直链下载](https://flclash.space/download)
 - **Clash Verge Rev v2.6.0** 服务模式与脚本指南：[clashvergeapp.store](https://clashvergeapp.store/)
 - **Clash Party v2.0.6** 配置与分流指南：[clashparty.click](https://clashparty.click/)
 - **Bettbox v1.20.5** 多平台使用指南：[bettbox.cyou](https://bettbox.cyou/)
