@@ -1,0 +1,31 @@
+# FlClash v0.9.6 / Bettbox v1.20.5 DoH + FakeIP + AI Split-Routing Override
+# Updated: 2026-12-23
+# Fixes ISP DNS pollution and Timeout/Error latency checks in Mihomo clients.
+# Full FlClash v0.9.6 guide: https://flclash.space/
+
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "*.lan"
+    - "*.local"
+    - "+.msftconnecttest.com"
+    - "+.msftncsi.com"
+    - "time.*.com"
+    - "ntp.*.com"
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  fallback:
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.google/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    geosite:
+      - gfw
