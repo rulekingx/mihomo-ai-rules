@@ -2,7 +2,7 @@
 
 适用于 **Mihomo (Clash Meta)** 内核客户端的模块化分流规则集、YAML 覆写模板与全局 JS 扩展脚本。已同步验证适配最新正式版：**FlClash v0.9.6**（官方仓库已迁移至 `concord-net/FlClash`）、**Clash Verge Rev v2.6.0**、**Clash Party v2.0.6**、**Bettbox v1.20.5** 与 **Clash Mi v1.0.34**。
 
-> 最近更新：`2026-12-23`
+> 最近更新：`2026-12-24`
 
 ## 目录结构
 
@@ -18,7 +18,8 @@ mihomo-ai-rules/
 │   ├── clash-verge-override.js    # Clash Verge Rev / Clash Party 全局 JS 扩展脚本（零侵入注入 AI 策略组）
 │   └── flclash-override.yaml      # FlClash / Bettbox 防 DNS 污染与 FakeIP 覆写模板（修复全红 Timeout）
 ├── docs/
-│   └── flclash-migration-v0.9.6.md # FlClash 迁库 concord-net v0.9.6 选型与常见报错排查笔记
+│   ├── flclash-migration-v0.9.6.md # FlClash 迁库 concord-net v0.9.6 选型与常见报错排查笔记
+│   └── bettbox-v1.20.5-sync-guide.md # Bettbox v1.20.5 多端 WebDAV 同步与 TUN 排错指南
 └── LICENSE                        # MIT License
 ```
 
@@ -69,7 +70,7 @@ rules:
 ## 方式二：Clash Verge Rev / FlClash 零侵入覆写
 
 - **Clash Verge Rev / Clash Party**：复制 [`scripts/clash-verge-override.js`](./scripts/clash-verge-override.js) 粘贴到客户端的 **「全局扩展脚本」** 启用即可自动生成 `AI-Tools` 与 `AI-Auto` 策略组。
-- **FlClash v0.9.6 / Bettbox v1.20.5**：导入 [`scripts/flclash-override.yaml`](./scripts/flclash-override.yaml) 启用加密 DoH + FakeIP，解决运营商 DNS 污染引起的测速全红 Timeout。另可查看 [FlClash v0.9.6 迁移与排错笔记](./docs/flclash-migration-v0.9.6.md)。
+- **FlClash v0.9.6 / Bettbox v1.20.5**：导入 [`scripts/flclash-override.yaml`](./scripts/flclash-override.yaml) 启用加密 DoH + FakeIP，解决运营商 DNS 污染引起的测速全红 Timeout。另可查看 [FlClash v0.9.6 迁移与排错笔记](./docs/flclash-migration-v0.9.6.md) 与 [Bettbox v1.20.5 WebDAV 同步指南](./docs/bettbox-v1.20.5-sync-guide.md)。
 
 ## 方式三：可视化在线生成完整配置
 
