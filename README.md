@@ -1,8 +1,8 @@
 # Mihomo / Clash AI、开发与流媒体分流规则库
 
-适用于 **Mihomo (Clash Meta)** 内核客户端的模块化分流规则集、YAML 覆写模板与全局 JS 扩展脚本。已同步验证适配最新正式版：**FlClash v0.9.6**（官方仓库已迁移至 `concord-net/FlClash`）、**Clash Verge Rev v2.6.0**、**Clash Party v2.0.6**、**Bettbox v1.20.5** 与 **Clash Mi v1.0.34**。
+适用于 **Mihomo (Clash Meta)** 内核客户端的模块化分流规则集、YAML 覆写模板与全局 JS 扩展脚本。已同步验证适配最新正式版：**FlClash v0.9.7**（官方仓库已迁移至 `concord-net/FlClash`）、**Clash Verge Rev v2.6.0**、**Clash Party v2.0.6**、**Bettbox v1.20.6** 与 **Clash Mi v1.0.35.3002**。
 
-> 最近更新：`2026-12-24`
+> 最近更新：`2026-12-28`
 
 ## 目录结构
 
@@ -84,7 +84,7 @@ rules:
 
 ## 相关 Mihomo 客户端中文文档
 
-- **FlClash v0.9.6** 安装与排错文档：[flclash.space](https://flclash.space/) · [国内直链下载](https://flclash.space/download)
+- **FlClash v0.9.7** 安装与排错文档：[flclash.space](https://flclash.space/) · [国内直链下载](https://flclash.space/download)
 - **Clash Verge Rev v2.6.0** 服务模式与脚本指南：[clashvergeapp.store](https://clashvergeapp.store/)
 - **Clash Party v2.0.6** 配置与分流指南：[clashparty.click](https://clashparty.click/)
-- **Bettbox v1.20.5** 多平台使用指南：[bettbox.cyou](https://bettbox.cyou/)
+- **Bettbox v1.20.6** 多平台使用指南：[bettbox.cyou](https://bettbox.cyou/)
