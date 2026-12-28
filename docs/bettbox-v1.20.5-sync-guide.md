@@ -1,6 +1,6 @@
-# Bettbox v1.20.5 Multi-Platform Setup & WebDAV Sync Guide
+# Bettbox v1.20.6 Multi-Platform Setup & WebDAV Sync Guide
 
-> Verified: `2026-12-24` · Applies to **Bettbox v1.20.5** (Windows / macOS / Linux / Android)
+> Verified: `2026-12-28` · Applies to **Bettbox v1.20.6** (Windows / macOS / Linux / Android)
 
 ## 1. Why Bettbox + Modular Mihomo Rules
 
